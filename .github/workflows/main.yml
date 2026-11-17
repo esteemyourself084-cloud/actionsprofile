@@ -1,12 +1,19 @@
 name: Build WF
 on:
- # push:
- #  branches:
- #     - main
+  push:
+   branches:
+      - main
 
   pull_request:
       branches:
          - main
+
+
+  workflow_dispatch:
+    
+    
+  schedule:
+    - cron: '15 2 * * 1-5' # Runs every day at 2:15 AM UTC 
           
 
 jobs:
